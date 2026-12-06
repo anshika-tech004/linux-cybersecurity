@@ -2,6 +2,7 @@
 During my Linux learning journey, I explored different aspects of system administration and basic security.
 This document summarizes some important observations and security principles understood through practical exercises.
 
+# Observation
 1. Importance of User Permissions
     - Linux uses permissions to control who can read, modify, or execute files.
 
